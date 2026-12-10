@@ -20,8 +20,8 @@ tombol yang menyala saat di-hover, dan progress bar yang bergerak halus.
 
 | Informasi   | Keterangan                        |
 |-------------|-----------------------------------|
-| Nama        | **ISI NAMA LENGKAP KAMU**         |
-| NIM         | **ISI NIM KAMU**                  |
+| Nama        | **NURLAELI HIDAYATI**         |
+| NIM         | **F1D02510129**                  |
 | Kelas       | 3D                                |
 | Mata Kuliah | Pemrograman Berorientasi Objek (PBO) |
 
@@ -110,8 +110,8 @@ nebula-task/
 Pastikan **JDK 11+** sudah terpasang.
 
 ```bash
-git clone https://github.com/USERNAME-KAMU/NAMA-REPO.git
-cd NAMA-REPO
+git clone https://github.com/nurlaelihdyti/nebula-task-gui-java
+cd nurlaelihdyti
 
 # Linux / macOS
 ./run.sh
