@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070A18"/><stop offset="1" stop-color="#2A1458"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF"><animate attributeName="stop-color" values="#00E5FF;#8E5CFF;#00E5FF" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#FF4D8D"><animate attributeName="stop-color" values="#FF4D8D;#00E5FF;#FF4D8D" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="neb1" cx="0.8" cy="0.4" r="0.5"><stop offset="0" stop-color="#8E5CFF" stop-opacity="0.5"/><stop offset="1" stop-color="#8E5CFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neb2" cx="0.35" cy="0.95" r="0.45"><stop offset="0" stop-color="#00E5FF" stop-opacity="0.25"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="planet" cx="0.35" cy="0.35" r="0.8"><stop offset="0" stop-color="#9B7BFF"/><stop offset="1" stop-color="#2A1458"/></radialGradient>
+    <linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <clipPath id="round"><rect width="900" height="260" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="900" height="260" fill="url(#bg)"/>
+    <rect width="900" height="260" fill="url(#neb1)"/>
+    <rect width="900" height="260" fill="url(#neb2)"/>
+
+    <!-- bintang berkelap-kelip -->
+    <g fill="#fff">
+      <circle cx="60"  cy="40"  r="1.6"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="150" cy="215" r="1.2"><animate attributeName="opacity" values="1;0.1;1" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="260" cy="30"  r="1.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="340" cy="230" r="1.3"><animate attributeName="opacity" values="1;0.2;1" dur="1.9s" repeatCount="indefinite"/></circle>
+      <circle cx="450" cy="22"  r="1.5"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="560" cy="205" r="1.9"><animate attributeName="opacity" values="1;0.1;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="640" cy="45"  r="1.3"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="730" cy="235" r="1.6"><animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
+      <circle cx="810" cy="60"  r="2"  ><animate attributeName="opacity" values="0.1;1;0.1" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="870" cy="160" r="1.2"><animate attributeName="opacity" values="1;0.1;1" dur="1.7s" repeatCount="indefinite"/></circle>
+      <circle cx="110" cy="130" r="1.1"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="700" cy="140" r="1.1"><animate attributeName="opacity" values="1;0.2;1" dur="2.3s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- bintang jatuh -->
+    <g>
+      <rect x="0" y="0" width="110" height="2.5" rx="1.2" fill="url(#shoot)" transform="rotate(20)">
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="900,-20;250,200" dur="4s" repeatCount="indefinite" begin="0s"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- planet + cincin + bulan -->
+    <g transform="translate(150,130)">
+      <g transform="rotate(-22)">
+        <ellipse rx="92" ry="25" fill="none" stroke="#FF4D8D" stroke-opacity="0.6" stroke-width="5"/>
+        <circle r="54" fill="url(#planet)"/>
+        <path d="M -92 0 A 92 25 0 0 0 92 0" fill="none" stroke="#00E5FF" stroke-opacity="0.8" stroke-width="5"/>
+        <circle r="7" fill="#E6EAFF">
+          <animateMotion dur="5s" repeatCount="indefinite" path="M -108 0 A 108 32 0 1 1 108 0 A 108 32 0 1 1 -108 0"/>
+        </circle>
+      </g>
+      <animateTransform attributeName="transform" type="translate" values="150,126;150,136;150,126" dur="5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- judul melayang -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-6;0,0" dur="4s" repeatCount="indefinite"/>
+      <text x="290" y="125" font-family="'Segoe UI', Arial, sans-serif" font-size="68" font-weight="800" fill="url(#ttl)" letter-spacing="3">NEBULA TASK</text>
+      <text x="293" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="19" fill="#B9C0F0">Planner tugas kuliah dengan Java Swing</text>
+    </g>
+
+    <!-- tag -->
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#E6EAFF">
+      <rect x="293" y="185" width="104" height="28" rx="14" fill="#8E5CFF" fill-opacity="0.35" stroke="#8E5CFF"><animate attributeName="stroke-opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></rect>
+      <text x="345" y="204" text-anchor="middle">JFrame</text>
+      <rect x="407" y="185" width="104" height="28" rx="14" fill="#00E5FF" fill-opacity="0.2" stroke="#00E5FF"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></rect>
+      <text x="459" y="204" text-anchor="middle">6 Layouts</text>
+      <rect x="521" y="185" width="116" height="28" rx="14" fill="#FF4D8D" fill-opacity="0.25" stroke="#FF4D8D"><animate attributeName="stroke-opacity" values="1;0.3;1" dur="3s" begin="1s" repeatCount="indefinite"/></rect>
+      <text x="579" y="204" text-anchor="middle">7 Listeners</text>
+    </g>
+  </g>
+</svg>
